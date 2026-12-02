@@ -192,52 +192,15 @@ Table 1: Salaries of All Hospital Employees
 Source table: staff
 Total employees represented: 30
 Currency: South African Rand (ZAR)
- 1 Employee 01   Chief Pathologist          Diagnostics Lab                     138,000
- 2 Employee 02   Chief Financial Officer    Finance                             152,000
- 3 Employee 03   Medical Director           Management                          160,000
- 4 Employee 04   Consultant Cardiologist    Cardiology                          132,000
- 5 Employee 05   Consultant Physician       Internal Medicine                   128,000
- 6 Employee 06   Senior Registrar           Emergency & Trauma                   74,000
- 7 Employee 07   HR Director                Human Resources                      96,000
- 8 Employee 08   HR Officer                 Human Resources                      32,000
- 9 Employee 09   IT Systems Administrator   IT                                   58,000
-10 Employee 10   Network Engineer           IT                                   46,000
-11 Employee 11   Registered Nurse           Emergency & Trauma                   34,000
-12 Employee 12   Registered Nurse           Pediatrics                           33,000
-13 Employee 13   Registered Nurse           Cardiology                           35,000
-14 Employee 14   Nursing Sister             Theatre                              42,000
-15 Employee 15   Pharmacist                 Pharmacy                             61,000
-16 Employee 16   Pharmacy Assistant         Pharmacy                             26,000
-17 Employee 17   Radiographer               Radiology                            44,000
-18 Employee 18   Radiographer               Radiology                            43,000
-19 Employee 19   Lab Technologist           Diagnostics Lab                      41,000
-20 Employee 20   Lab Technician             Diagnostics Lab                      35,000
-21 Employee 21   Consultant Radiologist     Radiology                           130,000
-22 Employee 22   Pediatrician               Pediatrics                          118,000
-23 Employee 23   Physiotherapist            Rehabilitation                       48,000
-24 Employee 24   Anaesthetist               Theatre                             135,000
-25 Employee 25   Facilities Manager         Operations                           52,000
-26 Employee 26   Billing Administrator      Finance                              29,000
-27 Employee 27   Security Supervisor        Operations                           27,000
-28 Employee 28   Receptionist               Front Office                         19,000
-29 Employee 29   Procurement Officer        Supply Chain                         38,000
-30 Employee 30   Ward Clerk                 Administration                       21,000
+<img width="801" height="450" alt="employees table" src="https://github.com/user-attachments/assets/4bd026cd-9625-4588-a40c-5514b474a4d0" />
 
 
 Table 2: Shareholders Details of the Hospital
 Source table: shareholders
 Total shareholders represented: 10
 
- 1 Shareholder 01                  18%       180,000 Ordinary
- 2 Shareholder 02                  15%       150,000 Ordinary
- 3 Shareholder 03                  12%       120,000 Ordinary
- 4 Shareholder 04                  11%       110,000 Ordinary
- 5 Shareholder 05                  10%       100,000 Ordinary
- 6 Shareholder 06                   9%        90,000 Ordinary
- 7 Shareholder 07                   8%        80,000 Preferential
- 8 Shareholder 08                   7%        70,000 Ordinary
- 9 Shareholder 09                   6%        60,000 Ordinary
-10 Shareholder 10                   4%        40,000 Preferential
+<img width="804" height="458" alt="shareholders table" src="https://github.com/user-attachments/assets/6978891b-0e3d-492a-8588-8965e27023c7" />
+
 Total ownership represented: 100%
 Total shares: 1,000,000
 
